@@ -4,10 +4,11 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    transition: 0.2s linear;
 }
 
 section {
-    padding: 2rem 2rem;
+    padding: 2rem  2rem;
     margin: 0 auto;
     max-width: 1300px;
 }
@@ -17,52 +18,27 @@ body {
     font-family: "Poppins", sans-serif;
 }
 
-header {
-    background-color: #0d0d0d;
-    display: flex;
+.header {
     position: fixed;  
-    align-items: center;
     top: 0;
     left: 0;
     right: 0;
     z-index:99;
-    justify-content: space-between;
-
 }
 
-.header, section {
+.header section {
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
-
-.header nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 2rem;
-}
-
-nav, ul {
-    display: flex;
-    gap: 30px;
-    list-style: none;
-     justify-content: flex-start; /* para garantir */
-     padding: 0;
-     margin: 0;
-}
-
-nav ul li a {
-    text-decoration: none;
-    color: white;
-    font-weight: 500;
-    padding: 5px 10px;
+     padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
 }
 
 .navegacao-primaria a {
   text-decoration: none;
   color: white;
   font-weight: 500;
+  margin: 0 2rem;
 }
 
 .name {
@@ -97,31 +73,58 @@ nav ul li a {
   transform: scaleX(1);
 }
 
-.contact, button {
-    display: inline-block;
-    border-radius: 30px;
-    text-transform: uppercase;
-    justify-content: center;
+.contact {
+  background: transparent;
+  color: #ffffff;; /* branco suave */
+  border: 1px solid #ffffff33; /* borda bem sutil */
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.contact:hover {
+  color: #ffffff;
+  border-color: #00ffff88; /* leve toque de cor ciano */
+  background: rgba(255, 255, 255, 0.05); /* só um brilho de fundo */
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+}
+
+.contact:active {
+  transform: scale(0.97);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.home-container {
+    background: url("assets/home-img.jpg");
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+
+.content {
+    max-width: 40rem;
+    margin-left: 2rem;
+}
+
+.content h3 {
+    color: #fff;
+    font-size: 2rem;
+}
+
+.content p {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.8;
+    padding: 1rem 0;
+    
+}
+
+.home-container section {
+    display: flex;
     align-items: center;
-    padding: 10px 20px; /* Ajuste no tamanho */
-    font-weight: 600; /* Negrito mais sutil */
-    font-size: 14px; /* Tamanho menor para não pesar */
-    background: #3b3b3b; /* Cor mais sóbria */
-    color: #fff; /* Texto claro para contraste */
-    border: 2px solid transparent; /* Bordas sutis */
-    transition: all 0.3s ease; /* Transição suave */
-    cursor: pointer;
+    min-height: 100vh;
 }
-
-.contact:hover, button:hover {
-    background: #5c5b5b; /* Leve mudança de cor ao passar o mouse */
-    border-color: #1b00b3a9; /* Adiciona uma borda colorida no hover */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
-}
-
-.contact:active, button:active {
-    background: #383838; /* Cor mais escura ao clicar */
-    box-shadow: none; /* Remove a sombra no clique */
-    transform: translateY(1px); /* Efeito de pressionado */
-}
-
